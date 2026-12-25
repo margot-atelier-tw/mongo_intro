@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# collected waitlist emails — never commit personal data
+/data/
+
 # vercel
 .vercel
 
