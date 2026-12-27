@@ -13,7 +13,7 @@ export default function WelcomeBanner() {
   return (
     <div className="flex items-center justify-center gap-3 bg-ink px-6 py-2 text-xs text-paper sm:text-sm">
       <span>
-        嗨，{name}！歡迎來到芒果本舖 🥭
+        嗨，{name}！歡迎來到芒果本舖呦 🥭
       </span>
       <button
         type="button"
